@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Fallback de seguridad por si usas Markdown puro sin layout */
+:root {
+  --theme-primary:  #00529e;
+  --theme-secondary:#f8bb00;
+  --theme-tertiary: #044172;
+  --theme-title:    #065cab;
+  --theme-subtitle: #cf9529;
+  --theme-txt:      #00529e;
+  --theme-bold:     #cf9529;
+  --theme-italic:   #03658c;
+}
+
+/* --- ESTILOS GENERALES --- */
+.slidev-layout {
+  text-align: justify;
+  font-family: 'Aptos', sans-serif;
+  font-size: 20px;
+}
+
+/* --- NEGRITAS --- */
+.slidev-layout strong,
+.slidev-layout b {
+  color: var(--theme-bold) !important;
+  font-weight: bold !important;
+}
+
+/* --- CURSIVAS --- */
+.slidev-layout em,
+.slidev-layout i {
+  color: var(--theme-italic) !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+}
+
+/* --- TÍTULOS --- */
+.slidev-layout h1,
+.slidev-layout h1 code {
+  color: var(--theme-title) !important;
+  font-weight: 600 !important;
+  line-height: 1;
+  margin-bottom: 0rem;
+  font-family: 'Roboto Condensed';
+}
+
+.slidev-layout h1 code {
+  font-family: 'Cascadia Code';
+}
+
+/* --- SUBTÍTULOS --- */
+.slidev-layout h1 + p {
+  color: var(--theme-subtitle) !important;
+  font-size: 1.5rem;
+  font-weight: 500;
+  opacity: 1 !important;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+/* --- TEXTO --- */
+.slidev-layout p {
+  color: var(--theme-txt) !important;
+  font-size: 20px;
+  margin-top: 10px;
+  margin-bottom: 0px; 
+  line-height: 1.5; 
+}
+
+.slidev-layout p + ul, 
+.slidev-layout p + ol {
+  margin-top: 5px;
+}
+
+.slidev-layout li,
+.slidev-layout ul, 
+.slidev-layout ol {
+  color: var(--theme-txt) !important;
+  margin-bottom: 0px;
+  line-height: 1.5;
+  font-size: 18px;
+}
+
+.slidev-layout code {
+  font-size: 14px;
+  font-weight: 400 !important;
+}
+
+.slidev-code {
+  margin-top: 5px !important;
+  margin-bottom: 5px !important;
+}
